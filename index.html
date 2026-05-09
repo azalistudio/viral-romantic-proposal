@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>For My Favorite Person</title>
+    <!-- Font Awesome CDN (Only External Asset) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="loading-screen">
+        <div class="heart-loader"><i class="fa-solid fa-heart"></i></div>
+        <p class="loading-text">Loading special surprise...</p>
+    </div>
+
+    <!-- Main Content App -->
+    <main id="app" class="hidden">
+
+        <!-- Hero Section -->
+        <section class="section hero glass-card">
+            <h1 id="typing-text"></h1>
+            <p class="subtitle fade-in">Just a little corner of the internet dedicated to my favorite human.</p>
+            <div class="gif-container fade-in">
+                <img src="images/cute_greeting.gif" alt="Cute greeting GIF" class="cute-gif">
+            </div>
+            <div class="scroll-indicator">
+                <i class="fa-solid fa-chevron-down bounce"></i>
+                <p>Scroll down</p>
+            </div>
+        </section>
+
+        <!-- Story Section -->
+        <section class="section story glass-card">
+            <h2>A few things I adore about you... <i class="fa-solid fa-sparkles text-accent"></i></h2>
+            <p>You make every single day brighter just by existing. Here are the scientifically proven facts:</p>
+
+            <div class="stats-container">
+                <div class="stat-box glass-card-inner">
+                    <span class="stat-number" data-target="100">0</span>%
+                    <p>Adorable</p>
+                </div>
+                <div class="stat-box glass-card-inner">
+                    <span class="stat-number" data-target="9999">0</span>%
+                    <p>Thoughts dedicated</p>
+                </div>
+                <div class="stat-box glass-card-inner">
+                    <span class="stat-number" data-target="100000">0</span>
+                    <p>Butterflies you've given me</p>
+                </div>
+            </div>
+
+            <div class="gif-container">
+                <img src="images/cute_feelings.gif" alt="Cute feelings GIF" class="cute-gif">
+            </div>
+        </section>
+
+        <!-- Proposal Section -->
+        <section class="section proposal glass-card">
+            <h2>Shall we write the rest of our stories together? <i class="fa-solid fa-heart text-primary"></i></h2>
+            <div class="button-container">
+                <button id="yes-btn" class="action-btn yes-btn">
+                    YES <i class="fa-solid fa-heart-arrow-up-right"></i>
+                </button>
+                <button id="no-btn" class="action-btn no-btn">
+                    NO <i class="fa-solid fa-heart-crack text-primary"></i>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Fake Processing Overlay -->
+    <div id="processing-screen" class="hidden">
+        <div class="processing-content glass-card">
+            <div class="spinner"></div>
+            <p id="processing-text">Processing your destiny...</p>
+        </div>
+    </div>
+
+    <!-- Success Screen -->
+    <div id="success-screen" class="hidden">
+        <h1 class="bounce-in">YAYYYYY <i class="fa-solid fa-heart text-primary"></i></h1>
+        <p class="success-subtitle">You just made me the happiest person alive!</p>
+        <div class="gif-container success-gif">
+            <img src="images/happy_celebration.gif" alt="Happy celebration GIF" class="cute-gif">
+        </div>
+        <button id="replay-btn" class="glass-btn">
+            <i class="fa-solid fa-backward-step"></i> Replay Memory
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
